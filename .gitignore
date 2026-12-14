@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# User data and storage
+storage/*
+!storage/.gitkeep
+
+# IDE
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+# Streamlit secrets
+.streamlit/secrets.toml

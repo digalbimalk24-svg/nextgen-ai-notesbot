@@ -1,0 +1,9 @@
+
+streamlit
+google-genai
+pymupdf
+numpy
+python-dotenv
+pillow
+pytesseract
+sentence-transformers
