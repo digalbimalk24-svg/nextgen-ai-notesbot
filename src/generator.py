@@ -35,7 +35,7 @@ Answer the user's question using ONLY the provided notes.
 Rules:
 1. Do not use outside knowledge.
 2. If the answer is not available in the notes, reply exactly:
-   Ei answer tumara notes re nahin.
+  The answer is not available in your uploaded notes.
 3. Give a clear and simple answer.
 4. Do not invent facts or sources.
 
