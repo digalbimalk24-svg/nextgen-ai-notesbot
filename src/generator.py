@@ -11,7 +11,7 @@ def generate_answer(question, retrieved_chunks):
         raise ValueError("Gemini API key is not configured.")
 
     if not retrieved_chunks:
-        return "Ei answer tumara notes re nahin."
+       return "The answer is not available in your uploaded notes."
 
     try:
         client = genai.Client(api_key=GEMINI_API_KEY)
@@ -52,7 +52,7 @@ USER QUESTION:
         )
 
         if not response.text:
-            return "Ei answer tumara notes re nahin."
+           return "The answer is not available in your uploaded notes."
 
         return response.text
 
